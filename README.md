@@ -222,7 +222,9 @@ VibeCast 专注文本流。语音识别发生在手机输入法内部，VibeCast
 
 ## 致谢
 
-产品、设计、编码、营销：All by Codex。感谢 OpenAI。
+首先感谢原作者与原版项目：[Pls-1q43/VibeCast](https://github.com/Pls-1q43/VibeCast)。这个 fork 版本基于原项目补充了面向新手和朋友分发的安装说明、异网使用说明与 AI Agent 部署提示词。
+
+也感谢 OpenAI 与 Codex 对本 fork 版本的新手体验文档和打包流程优化提供帮助。
 
 ## License
 
