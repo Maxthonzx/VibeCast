@@ -1,3 +1,59 @@
+<h1 align="center">这是 Maxthonzx fork 的新手友好版本</h1>
+
+<p align="center">
+  本分支面向不熟悉 GitHub、命令行和本地构建的 Mac 用户，重点补充“让 AI Agent 帮你安装/打包/排障”的使用说明。
+  <br />
+  原版项目请看：
+  <a href="https://github.com/Pls-1q43/VibeCast">Pls-1q43/VibeCast</a>
+</p>
+
+## 让 AI Agent 帮你安装
+
+如果你不懂代码，也不想自己研究构建命令，可以把这个 fork 项目地址发给你常用的 AI Agent，让它在你的 Mac 上帮你完成克隆、构建、启动和手机连接验证。
+
+| 使用方式 | 适合谁 | 你需要做什么 |
+|---|---|---|
+| 让 AI Agent 全程处理 | 不懂 GitHub / 不想碰命令行 | 把下面提示词发给 AI Agent |
+| 自己下载朋友安装包 | 只想直接使用 App | 看 [给朋友的 3 分钟安装指南](docs/FRIENDLY_INSTALL.md) |
+| 外出异网使用 | 手机 5G、Mac 咖啡店 Wi-Fi | 看 [外出异网使用指南](docs/REMOTE_USE.md) |
+
+可以直接复制这段提示词：
+
+```text
+请帮我在这台 macOS 电脑上部署 VibeCast 的新手友好 fork 版本：
+
+项目地址：https://github.com/Maxthonzx/VibeCast
+推荐分支：friend-install-experience
+
+我的目标：
+1. 不要求我理解代码细节；
+2. 帮我克隆项目并切到推荐分支；
+3. 检查 Node.js、npm、Swift、Xcode Command Line Tools 是否可用；
+4. 如果依赖缺失，请先告诉我需要安装什么；
+5. 构建 Web 资源和 macOS App；
+6. 生成可以发给朋友的安装包；
+7. 启动 VibeCast.app；
+8. 告诉我如何给 VibeCast 授权“辅助功能”；
+9. 帮我确认 Mac 的 8787 端口是否已监听；
+10. 告诉我手机应该怎么打开访问地址；
+11. 如果我的手机和 Mac 不在同一个网络，请优先指导我使用 Tailscale；
+12. 不要把含 token 的完整访问地址发到公开聊天里。
+
+请优先执行这些命令：
+
+git clone https://github.com/Maxthonzx/VibeCast.git
+cd VibeCast
+git switch friend-install-experience
+bash scripts/package_friend_release.sh
+open dist/VibeCast.app
+
+完成后请给我：
+1. App 路径；
+2. 朋友安装包路径；
+3. 手机连接步骤；
+4. 常见问题排查步骤。
+```
+
 <p align="center">
   <img src="brand/vibecast-logo.svg" alt="VibeCast" width="360" />
 </p>
