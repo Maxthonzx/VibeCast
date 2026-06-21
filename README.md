@@ -22,6 +22,17 @@ VibeCast 把手机变成 Mac 上的高效输入面板：手机负责用你熟悉
 
 它的体验很直接：拿起手机说话，在 Mac 上写入；在手机上修改，在 Mac 上同步；确认后发送，让 Vibe Coding 的输入节奏跟上你的思路。
 
+## 给朋友安装
+
+如果你不是开发者，优先看这条路径：下载别人打好的 VibeCast 包，打开 App，给辅助功能权限，然后用手机浏览器连接 Mac。
+
+| 你是谁 | 入口 |
+|---|---|
+| 只想安装使用 | [3 分钟安装指南](docs/FRIENDLY_INSTALL.md) |
+| 手机和 Mac 经常不在同一个网络 | [外出异网使用指南](docs/REMOTE_USE.md) |
+| 页面连不上或写不进去 | [新手排障指南](docs/TROUBLESHOOTING_FRIENDLY.md) |
+| 想打包发给朋友 | 运行 `bash scripts/package_friend_release.sh` |
+
 ## 界面截图
 
 | 手机端输入面板 | 目标 App 配置页 |
@@ -128,6 +139,9 @@ VibeCast/
 
 ## 文档
 
+- [给朋友的 3 分钟安装指南](docs/FRIENDLY_INSTALL.md)
+- [外出异网使用指南](docs/REMOTE_USE.md)
+- [新手排障指南](docs/TROUBLESHOOTING_FRIENDLY.md)
 - [安装与使用](docs/INSTALL.md)
 - [目标应用配置](docs/CONFIGURATION.md)
 - [架构说明](docs/ARCHITECTURE.md)

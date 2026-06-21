@@ -2,6 +2,8 @@
 
 VibeCast 由一个 macOS 菜单栏 App 和一个手机端网页组成。Mac 负责托管网页、维护 WebSocket 连接、聚焦目标应用、写入文本和执行发送；Android 手机只负责打开网页并使用输入法输入文字。
 
+如果你拿到的是朋友发来的安装包，不需要自己构建项目，优先看 [给朋友的 3 分钟安装指南](FRIENDLY_INSTALL.md)。
+
 ## 系统要求
 
 - macOS 13 Ventura 及以上
